@@ -1,0 +1,6 @@
+{
+  "name": "ReelShield",
+  "description": "Smart social media short-form video and reel scroll blocker powered by Android Accessibility interception, scroll quotas, focus schedules, and mindful friction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

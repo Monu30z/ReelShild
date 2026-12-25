@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ReelShield</string>
+    <string name="accessibility_service_label">ReelShield Scroll Interceptor</string>
+    <string name="accessibility_service_description">ReelShield uses Accessibility Events only to detect when you open short-form video feeds (Instagram Reels, YouTube Shorts, TikTok, Facebook Reels, Snapchat Spotlight, Reddit Watch) and, when a Focus Task or locked schedule is active, blocks those apps\' home screens and prevents uninstalling or force-stopping ReelShield inside Settings. No personal messages or passwords are ever read or stored.</string>
+    <string name="device_admin_label">ReelShield Task Lock</string>
+    <string name="device_admin_description">Prevents ReelShield from being uninstalled while you have an active Focus Task or locked Quiet Hours schedule running. No device wipe or password policies are used.</string>
+    <string name="device_admin_add_explanation">Enable Task Lock Protection so Android blocks uninstalling ReelShield while your focus task or locked schedule is active.</string>
+    <string name="device_admin_disable_warning_active">A Focus Task or locked schedule is currently active! Disabling Task Lock removes uninstall protection before your goal is complete.</string>
+    <string name="device_admin_disable_warning_idle">Disabling Task Lock allows ReelShield to be uninstalled normally.</string>
+    <string name="blocked_home_title">Home Screen Blocked</string>
+    <string name="blocked_home_unlocked_title">Task Complete — Unlocked!</string>
+    <string name="blocked_home_return_button">Back to ReelShield</string>
+    <string name="blocked_home_emergency_button">Emergency Unlock</string>
+    <string name="blocked_home_close_button">Done</string>
+    <string name="nav_dashboard">Shield</string>
+    <string name="nav_activity">Activity</string>
+    <string name="shield_active_title">Protection is ON</string>
+    <string name="shield_paused_title">Paused for Break</string>
+    <string name="shield_inactive_title">Protection is OFF</string>
+    <string name="accessibility_connected">System blocker connected</string>
+    <string name="accessibility_needed">Turn on Accessibility to block Reels</string>
+    <string name="open_accessibility_settings">Enable</string>
+    <string name="strict_mode_title">3-Second Mindful Pause</string>
+    <string name="strict_mode_subtitle">Ask for a quick 3-second breath before pausing protection</string>
+    <string name="add_schedule_button">Add Quiet Hours</string>
+    <string name="clear_history_button">Clear</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        No destructive policies (wipe-data, reset-password, force-lock) are requested.
+        Activating Device Admin alone lets Android OS prevent accidental uninstallation
+        while a user's Focus Task or Quiet Hours lock is running.
+    -->
+    <uses-policies />
+</device-admin>
